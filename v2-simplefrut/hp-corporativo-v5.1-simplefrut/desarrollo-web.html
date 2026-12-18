@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Corporate web development | Haciendo Páginas SpA">Desarrollo web corporativo | Haciendo Páginas SpA</title>
+<meta name="description" content="Desarrollamos portales, áreas privadas OWASP, pagos con ERP y sistemas de reservas." data-alt="We build portals, OWASP private areas, ERP payments and booking systems.">
+<link rel="canonical" href="https://haciendopaginas.com/desarrollo-web/">
+<link rel="alternate" hreflang="es" href="https://haciendopaginas.com/desarrollo-web/">
+<link rel="alternate" hreflang="en" href="https://haciendopaginas.com/desarrollo-web/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://haciendopaginas.com/desarrollo-web/">
+<meta property="og:locale" content="es_CL">
+<meta property="og:url" content="https://haciendopaginas.com/desarrollo-web/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Haciendo Páginas SpA">
+<meta property="og:title" content="Desarrollo web corporativo" data-alt="Corporate web development">
+<meta property="og:description" content="Desarrollamos portales, áreas privadas OWASP, pagos con ERP y sistemas de reservas." data-alt="We build portals, OWASP private areas, ERP payments and booking systems.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%230085ff'/%3E%3Ctext x='24' y='31' font-family='Arial' font-weight='bold' font-size='21' text-anchor='middle' fill='white'%3EHP%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css?v=8c2ef0344c">
+<link rel="stylesheet" href="assets/styles.css?v=17bec9828f">
+<style>
+/* Sistema visual alineado a index.html */
+:root{
+  --sf-blue:#0085ff;
+  --sf-blue-dark:#0066cc;
+  --sf-sky:#38bdf8;
+  --sf-ink:#020617;
+  --sf-muted:#475569;
+  --sf-ice:#f8fafc;
+  --sf-border:#e2e8f0;
+  --sf-radius:1.25rem;
+}
+
+.btn.primary{background:#006ad1;border-color:#006ad1;color:#fff}
+.btn.primary:hover{background:#0056b3;border-color:#0056b3;color:#fff}
+
+.sf-head{text-align:center;max-width:44rem;margin:0 auto clamp(2.25rem,4vw,3.25rem)}
+.sf-head h2{font-size:clamp(2rem,3.4vw,3rem);color:var(--sf-ink);letter-spacing:-.04em;line-height:1.12;margin:0}
+.sf-head h2 .sf-accent{color:var(--sf-blue)}
+
+/* Hero split sobrio sobre #020617 */
+.sf-hero.split{
+  background:radial-gradient(ellipse 70% 55% at 50% 0%,#0b254a 0%,#041026 52%,#020617 100%);
+  color:#fff;
+  border-radius:2rem;
+  box-shadow:0 20px 50px rgba(2,6,23,.16),inset 0 1px 0 rgba(255,255,255,.08);
+  padding:clamp(2.75rem,4.8vw,4.5rem) clamp(1.5rem,4vw,4rem);
+  gap:clamp(2rem,4.5vw,4rem);
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+}
+.sf-hero.split::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:radial-gradient(rgba(56,189,248,.14) 1px,transparent 1px) center/24px 24px;
+  mask-image:radial-gradient(ellipse 75% 65% at 50% 35%,#000 10%,transparent 85%);
+  pointer-events:none;
+}
+.sf-hero.split h1{
+  color:#fff;
+  font-size:clamp(2.35rem,4.2vw,4rem);
+  line-height:1.08;
+  letter-spacing:-.045em;
+  margin:0 0 1.25rem;
+}
+.sf-hero .sf-h1-accent{
+  display:block;
+  color:var(--sf-sky);
+  margin-top:.1em;
+}
+.sf-hero.split>div:first-of-type>p{
+  color:#cbd5e1;
+  font-size:clamp(1.02rem,1.25vw,1.18rem);
+  line-height:1.62;
+  max-width:32rem;
+  margin:0 0 1.75rem;
+}
+.sf-hero .btn.primary{
+  border-radius:.85rem;
+  background:#006ad1;
+  border-color:#006ad1;
+  color:#fff;
+  box-shadow:0 6px 18px rgba(0,106,209,.28);
+}
+.sf-hero .btn.primary:hover{
+  background:#0056b3;
+  border-color:#0056b3;
+}
+.sf-hero .console{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(56,189,248,.22);
+  border-radius:1.25rem;
+  padding:.85rem;
+  color:var(--sf-ink);
+}
+.sf-hero .console>div{
+  border-color:#dbeafe;
+  border-radius:.95rem;
+  box-shadow:0 16px 36px rgba(2,6,23,.35);
+}
+
+/* Capacidades — tarjetas blancas limpias con borde fino */
+.capabilities{background:#fff}
+.capabilities .cap{
+  background:#fff;
+  border:1px solid var(--sf-border);
+  border-radius:var(--sf-radius);
+  padding:clamp(1.75rem,3vw,2.75rem);
+  box-shadow:0 4px 16px rgba(2,6,23,.04);
+  gap:clamp(1.75rem,4vw,3.5rem);
+}
+.capabilities .cap+.cap{margin-top:1.5rem}
+.capabilities .cap-copy h3{
+  color:var(--sf-ink);
+  font-size:clamp(1.5rem,2.1vw,1.95rem);
+  letter-spacing:-.035em;
+  margin:0 0 .85rem;
+}
+.capabilities .cap-copy p{color:var(--sf-muted);line-height:1.6}
+.capabilities .cap-copy .checklist{color:var(--sf-muted);gap:.65rem;margin-top:1.25rem}
+.capabilities .cap-copy .checklist .ico{color:var(--sf-blue)}
+.capabilities .sample{
+  background:var(--sf-ice);
+  border:1px solid var(--sf-border);
+  border-radius:1rem;
+  box-shadow:none;
+  padding:clamp(1.15rem,2vw,1.75rem);
+}
+.capabilities .sample-row{border-top-color:var(--sf-border)}
+.capabilities .sample-icon{background:#eff6ff;color:var(--sf-blue)}
+.capabilities .cap-action .btn.primary{
+  border-radius:.85rem;
+  background:#006ad1;
+  border-color:#006ad1;
+  color:#fff;
+  box-shadow:0 6px 16px rgba(0,106,209,.2);
+}
+.capabilities .cap-action .btn.primary:hover{
+  background:#0056b3;
+  border-color:#0056b3;
+}
+
+/* Estándares — franja gris hielo #F8FAFC con 4 tarjetas blancas limpias */
+.sf-standards{
+  background:var(--sf-ice);
+  border-top:1px solid var(--sf-border);
+  border-bottom:1px solid var(--sf-border);
+  color:var(--sf-ink);
+}
+.sf-standards .standard-list{
+  margin-top:0;
+  gap:1.25rem;
+}
+.sf-standards .standard-list>div{
+  background:#fff;
+  border:1px solid var(--sf-border);
+  border-radius:var(--sf-radius);
+  padding:1.6rem 1.5rem;
+  box-shadow:0 2px 10px rgba(2,6,23,.03);
+}
+.sf-standards .standard-top{
+  justify-content:space-between;
+  align-items:center;
+  color:var(--sf-blue);
+}
+.sf-standards .sf-std-icon{
+  width:2.85rem;
+  height:2.85rem;
+  border-radius:.8rem;
+  background:#eff6ff;
+  color:var(--sf-blue);
+  display:grid;
+  place-items:center;
+}
+.sf-standards .sf-std-icon .ico{width:1.45rem;height:1.45rem}
+.sf-standards .standard-top strong{
+  color:var(--sf-ink);
+  font-size:clamp(1.25rem,1.8vw,1.6rem);
+  letter-spacing:-.04em;
+  font-variant-numeric:tabular-nums;
+}
+.sf-standards .standard-list h3{
+  color:var(--sf-ink);
+  font-size:1.15rem;
+  margin:1.15rem 0 .5rem;
+  letter-spacing:-.025em;
+}
+.sf-standards .standard-list p{
+  color:var(--sf-muted);
+  font-size:.93rem;
+  line-height:1.55;
+}
+
+/* Cierre alineado a index.html */
+.close-project{
+  background:linear-gradient(180deg,#f8fafc 0%,#eff6ff 100%);
+  border:1px solid #bfdbfe;
+  border-radius:1.75rem;
+}
+.close-project .actions .btn{border-radius:.85rem}
+
+@media(max-width:62em){
+  .sf-standards .standard-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:56em){
+  .sf-hero.split{padding:2.5rem 1.5rem;text-align:center}
+  .sf-hero.split>div:first-of-type>p{margin-inline:auto}
+}
+@media(max-width:48em){
+  .sf-hero.split{border-radius:1.5rem;padding:2.25rem 1rem}
+  .sf-hero.split h1{font-size:clamp(2rem,8vw,2.75rem)}
+  .sf-standards .standard-list{grid-template-columns:1fr;max-width:28rem;margin-inline:auto}
+}
+</style>
+<script defer src="assets/app.js?v=8be87eab90"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://haciendopaginas.com/#empresa", "name": "Haciendo Páginas SpA", "url": "https://haciendopaginas.com/", "email": "contacto@haciendopaginas.com", "areaServed": ["Chile", "España", "Perú"], "description": "Ingeniería web corporativa y soporte Moodle con integración SENCE para empresas e instituciones educativas."}, {"@type": "Service", "name": "Desarrollo web corporativo", "url": "https://haciendopaginas.com/desarrollo-web/", "description": "Desarrollamos portales, áreas privadas OWASP, pagos con ERP y sistemas de reservas.", "provider": {"@id": "https://haciendopaginas.com/#empresa"}}]}</script></head><body id="inicio" data-page="desarrollo-web"><svg class="defs" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10.5h18M7.5 14h.1m4.4 0h.1m4.4 0h.1M7.5 17.4h.1m4.4 0h.1"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M21.8 11.8A9.7 9.7 0 0 1 7.5 20.4L2 22l1.5-5.3A9.7 9.7 0 1 1 21.8 11.8Z"/><path fill="currentColor" stroke="none" d="M8.1 6.8c.3-.3.6-.4.9-.4h.6c.3 0 .5.1.7.6l1 2.3c.2.5-.5 1.1-1 1.7-.2.2-.1.4 0 .6.8 1.3 1.9 2.2 3.2 2.7.3.1.5.1.7-.1l.9-1.1c.2-.3.5-.3.8-.2l2.1 1c.3.2.4.3.4.6-.1 1-.4 1.8-1.3 2.3-1 .5-2 .5-3.3 0-2.6-.9-4.9-3-6.2-5.4-.8-1.5-.8-3.5.5-4.6Z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1m0-15.5a3.5 3.5 0 0 1 0 6.8M18 14a5 5 0 0 1 4 5v1"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14.5 4l-5 16"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H6.7A5 5 0 1 1 7 9.1a6.5 6.5 0 0 1 12.6 1.6A4.3 4.3 0 0 1 17.5 19Z"/><path d="m9.5 13.5 1.7 1.7 4-4"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.3"/><path d="M8 10V6a4 4 0 0 1 8 0v4m-4 4v3"/></symbol>
+<symbol id="i-tick" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7" stroke-width="2.6"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4Z"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5L1 9Zm4 2v5q7 5 14 0v-5m3-1v6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="i-screen" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M6 6.5h.1m3 0h.1"/></symbol>
+<symbol id="i-verify" viewBox="0 0 24 24"><path d="m12 2 8 3v6q0 7-8 11-8-4-8-11V5l8-3Z"/><path d="m8.5 11.7 2.3 2.3 4.7-4.7"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.2"/><path d="M2 10h20M6 15h4"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3.5"/><path d="M4 5.5v13c0 4.6 16 4.6 16 0v-13M4 12c0 4.6 16 4.6 16 0"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M2 7V5a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7ZM2 10h20"/></symbol>
+<symbol id="i-speed" viewBox="0 0 24 24"><path d="M3.4 18a10 10 0 1 1 17.2 0H3.4ZM12 14l5-6"/><circle cx="12" cy="14" r="1.25"/></symbol>
+</defs></svg><a href="#contenido" class="skip"><span data-en="Skip to content">Ir al contenido</span></a>
+<header class="top">
+  <a class="brand" data-route="/" href="/"><span class="hp" aria-hidden="true">HP</span><span>Haciendo<b>Páginas</b></span></a>
+  <nav id="nav" aria-label="Principal" data-label="Main"><a data-route="/" href="/" data-en="Home">Inicio</a><a aria-current="page" data-route="/desarrollo-web/" href="/desarrollo-web/" data-en="Web Development">Desarrollo Web</a><a data-route="/soporte-moodle/" href="/soporte-moodle/" data-en="Moodle &amp; SENCE">Moodle &amp; SENCE</a><a data-route="/nosotros/" href="/nosotros/" data-en="About Us">Nosotros</a><a data-route="/#faq" href="/#faq" data-en="FAQs">Preguntas Frecuentes</a><a data-route="/contacto/" href="/contacto/" data-en="Contact">Contacto</a><a class="btn primary quick" data-route="/agenda/" href="/agenda/"><svg aria-hidden="true" class="ico "><use href="#i-calendar"/></svg><span data-en="Book a Call (20 min)">Agendar Reunión (20 min)</span></a></nav>
+  <div class="tools">
+    <div class="lang" role="group" aria-label="Idioma" data-label="Language">
+      <button type="button" lang="es" aria-label="Español" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" lang="en" aria-label="English" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn primary quick" data-route="/agenda/" href="/agenda/"><svg aria-hidden="true" class="ico "><use href="#i-calendar"/></svg><span data-en="Book a Call (20 min)">Agendar Reunión (20 min)</span></a>
+    <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menú" data-label="Menu"><svg aria-hidden="true" class="ico "><use href="#i-menu"/></svg><svg aria-hidden="true" class="ico "><use href="#i-close"/></svg></button>
+  </div>
+</header><main id="contenido" tabindex="-1">
+
+<section class="sf-hero shell split">
+  <div>
+    <h1>
+      <span data-en="Web development">Desarrollo web</span>
+      <span class="sf-h1-accent" data-en="for business">corporativo</span>
+    </h1>
+    <p data-en="Fast sites, private portals and payments connected to your business systems.">Portales rápidos, áreas privadas y pagos conectados a los sistemas de tu empresa.</p>
+    <a class="btn primary" data-route="/agenda/" href="/agenda/"><svg aria-hidden="true" class="ico "><use href="#i-calendar"/></svg><span data-en="Book a consultation (20 min)">Agendar diagnóstico (20 min)</span></a>
+  </div>
+  <div class="console"><div><div class="bar"><i></i>portal.corporativo.cl<small data-en="Demo">Demo</small></div><div class="tabset browser"><div role="tablist" aria-label="Métricas" data-label="Metrics"><button type="button" role="tab" id="browser0" aria-selected="true" aria-controls="browser0p" tabindex="0"><span data-en="Speed">Velocidad</span></button><button type="button" role="tab" id="browser1" aria-selected="false" aria-controls="browser1p" tabindex="-1"><span data-en="Security">Seguridad</span></button><button type="button" role="tab" id="browser2" aria-selected="false" aria-controls="browser2p" tabindex="-1"><span data-en="Code">Código</span></button></div><div aria-live="polite" aria-atomic="true"><div role="tabpanel" tabindex="0" id="browser0p" aria-labelledby="browser0" >
+    <div class="meters"><div class="gauge"><strong>100<small>/100</small></strong></div><div class="vitals">Core Web Vitals<div><svg aria-hidden="true" class="ico "><use href="#i-lock"/></svg> SSL 256-bit</div><div><svg aria-hidden="true" class="ico "><use href="#i-cloud"/></svg> <span data-en="Load time 0.8s">Carga 0.8s</span></div></div></div>
+  </div><div role="tabpanel" tabindex="0" id="browser1p" aria-labelledby="browser1" hidden><div class="mini"><svg aria-hidden="true" class="ico "><use href="#i-verify"/></svg><strong data-en="OWASP security">Seguridad OWASP</strong><p data-en="SSL 256-bit · Roles and permissions">SSL 256-bit · Roles y permisos</p></div></div><div role="tabpanel" tabindex="0" id="browser2p" aria-labelledby="browser2" hidden><div class="mini"><svg aria-hidden="true" class="ico "><use href="#i-code"/></svg><strong data-en="100% code ownership">100% código propio</strong><p data-en="Client-owned Git repository and access">Repositorio Git y accesos del cliente</p></div></div></div></div></div></div>
+</section>
+
+<section class="wrap section capabilities" id="capacidades">
+  <div class="sf-head">
+    <h2><span data-en="Four corporate ">Cuatro Capacidades </span><span class="sf-accent" data-en="web capabilities">Corporativas</span></h2>
+  </div>
+  <article class="cap" id="portales">
+    <div class="cap-copy"><h3 data-en="Corporate websites">Portales web corporativos</h3><p data-en="Your customers can find services, get answers and request a quote from any device.">Tus clientes encuentran servicios, consultan información y piden una cotización desde cualquier dispositivo.</p><ul class="checklist"><li><svg aria-hidden="true" class="ico"><use href="#i-tick"/></svg><span data-en="Fast, accessible pages.">Páginas rápidas y accesibles.</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-tick"/></svg><span data-en="Technical SEO and multilingual content.">SEO técnico y contenido en varios idiomas.</span></li></ul></div>
+    <div class="sample" aria-hidden="true"><div class="sample-title"><strong data-en="Lighthouse targets">Objetivos de Lighthouse</strong><small class="status" data-en="Example">Ejemplo</small></div><div class="scores"><div><strong>100</strong><span data-en="Performance">Rendimiento</span></div><div><strong>100</strong><span data-en="Accessibility">Accesibilidad</span></div><div><strong>100</strong><span data-en="Best practices">Buenas prácticas</span></div><div><strong>100</strong><span data-en="SEO">SEO</span></div></div></div>
+  </article>
+  <article class="cap" id="acceso">
+    <div class="cap-copy"><h3 data-en="Private client portals">Áreas privadas de clientes</h3><p data-en="Each customer can view reports and download files using their own access permissions.">Cada cliente consulta sus informes y descarga documentos desde una cuenta con permisos propios.</p><ul class="checklist"><li><svg aria-hidden="true" class="ico"><use href="#i-tick"/></svg><span data-en="Role-based access and two-step verification.">Acceso por roles y doble verificación.</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-tick"/></svg><span data-en="Expiring links and a download history.">Enlaces temporales y registro de descargas.</span></li></ul></div>
+    <div class="sample" aria-hidden="true"><div class="sample-title"><strong data-en="Customer portal">Portal de clientes</strong><small class="status" data-en="Example">Ejemplo</small></div><div class="sample-row"><span class="sample-icon"><svg aria-hidden="true" class="ico"><use href="#i-users"/></svg></span><b data-en="User profile">Perfil del usuario</b><small data-en="Customer">Cliente</small></div><div class="sample-row"><span class="sample-icon"><svg aria-hidden="true" class="ico"><use href="#i-lock"/></svg></span><b data-en="Two-step login">Doble verificación</b><small data-en="On">Activa</small></div><div class="sample-row"><span class="sample-icon"><svg aria-hidden="true" class="ico"><use href="#i-folder"/></svg></span><b data-en="My documents">Mis documentos</b><small data-en="Private access">Acceso privado</small></div></div>
+  </article>
+  <article class="cap" id="pagos">
+    <div class="cap-copy"><h3 data-en="Payments linked to your ERP">Pagos conectados a tu ERP</h3><p data-en="Once a payment clears, the system activates the service and logs the transaction in your business software.">Cuando se confirma el pago, el sistema activa el servicio y registra la transacción en tu empresa.</p><ul class="checklist"><li><svg aria-hidden="true" class="ico"><use href="#i-tick"/></svg><span data-en="Webpay, Stripe or Flow integrations.">Integración con Webpay, Stripe o Flow.</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-tick"/></svg><span data-en="Automatic receipt delivery.">Envío automático del comprobante.</span></li></ul></div>
+    <div class="sample" aria-hidden="true"><div class="sample-title"><strong data-en="Payment flow">Flujo de un pago</strong><small class="status" data-en="Example">Ejemplo</small></div><div class="sample-row"><span class="sample-icon"><svg aria-hidden="true" class="ico"><use href="#i-card"/></svg></span><b data-en="Webpay payment">Pago con Webpay</b><small data-en="Approved">Aprobado</small></div><div class="sample-row"><span class="sample-icon"><svg aria-hidden="true" class="ico"><use href="#i-verify"/></svg></span><b data-en="Purchased service">Servicio contratado</b><small data-en="Active">Activo</small></div><div class="sample-row"><span class="sample-icon"><svg aria-hidden="true" class="ico"><use href="#i-db"/></svg></span><b data-en="ERP entry">Registro en el ERP</b><small data-en="Synced">Sincronizado</small></div></div>
+  </article>
+  <article class="cap" id="reservas">
+    <div class="cap-copy"><h3 data-en="Real-time bookings">Reservas en tiempo real</h3><p data-en="Customers see available times, book appointments and reschedule without calling your team.">Tus clientes ven las horas disponibles, reservan y reprograman sin llamar a tu equipo.</p><ul class="checklist"><li><svg aria-hidden="true" class="ico"><use href="#i-tick"/></svg><span data-en="Google Calendar and Outlook sync.">Sincronización con Google Calendar y Outlook.</span></li><li><svg aria-hidden="true" class="ico"><use href="#i-tick"/></svg><span data-en="WhatsApp or email reminders.">Recordatorios por WhatsApp o correo.</span></li></ul></div>
+    <div class="sample" aria-hidden="true"><div class="sample-title"><strong data-en="Available times">Disponibilidad</strong><small class="status" data-en="Example">Ejemplo</small></div><div class="schedule"><svg aria-hidden="true" class="ico"><use href="#i-calendar"/></svg><b data-en="Tuesday, June 16">Martes 16 de junio</b><div class="times"><span>09:00</span><strong>10:30</strong><span>12:00</span></div><div><svg aria-hidden="true" class="ico"><use href="#i-tick"/></svg><span data-en="Email confirmation sent">Confirmación enviada por correo</span></div></div></div>
+  </article>
+  <div class="cap-action"><a class="btn primary" data-route="/agenda/" href="/agenda/"><svg aria-hidden="true" class="ico "><use href="#i-calendar"/></svg><span data-en="Book a technical consultation (20 min)">Agendar Diagnóstico Técnico (20 min)</span></a></div>
+</section>
+
+<section class="sf-standards" id="estandares">
+  <div class="wrap section">
+    <div class="sf-head">
+      <h2><span data-en="Technical guarantees ">Garantías técnicas </span><span class="sf-accent" data-en="included in every project">incluidas en cada proyecto</span></h2>
+    </div>
+    <div class="standard-list">
+      <div><div class="standard-top"><span class="sf-std-icon" aria-hidden="true"><svg class="ico"><use href="#i-speed"/></svg></span><strong>100/100</strong></div><h3 data-en="Core Web Vitals">Core Web Vitals</h3><p data-en="We measure Core Web Vitals and optimize loading with a target score of 100 in Lighthouse.">Medimos los Core Web Vitals y optimizamos la carga con una meta de 100 en Lighthouse.</p></div>
+      <div><div class="standard-top"><span class="sf-std-icon" aria-hidden="true"><svg class="ico"><use href="#i-verify"/></svg></span><strong>OWASP</strong></div><h3 data-en="Corporate Security">Seguridad Corporativa</h3><p data-en="We review roles, input validation and connection encryption.">Revisamos el acceso por roles, la validación de datos y el cifrado de las conexiones.</p></div>
+      <div><div class="standard-top"><span class="sf-std-icon" aria-hidden="true"><svg class="ico"><use href="#i-code"/></svg></span><strong>100%</strong></div><h3 data-en="Code Ownership">Propiedad del Código</h3><p data-en="You receive the repository, credentials and documentation for your custom software.">Recibes el repositorio, los accesos y la documentación del desarrollo a medida.</p></div>
+      <div><div class="standard-top"><span class="sf-std-icon" aria-hidden="true"><svg class="ico"><use href="#i-cloud"/></svg></span><strong>99.9%</strong></div><h3 data-en="High-concurrency Cloud">Cloud Alta Concurrencia</h3><p data-en="We plan for peak demand based on your agreed service level.">Preparamos la infraestructura para picos de tráfico según el nivel de servicio acordado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="wrap close-project">
+  <h2 data-en="Let’s review the architecture of your next website or platform">Evaluemos la arquitectura de tu próximo portal o plataforma web</h2>
+  <p data-en="Book 20 minutes with a senior engineer to review your integrations, user volume and security requirements.">Agenda 20 minutos con un ingeniero senior para revisar tus integraciones, el volumen de usuarios y los requisitos de seguridad.</p>
+  <div class="actions"><a class="btn primary" data-route="/agenda/" href="/agenda/"><svg aria-hidden="true" class="ico "><use href="#i-calendar"/></svg><span data-en="Book a technical consultation (20 min)">Agendar Diagnóstico Técnico (20 min)</span></a><a href="https://wa.me/56989533812" target="_blank" rel="noopener noreferrer" class="btn whatsapp" data-chat><svg aria-hidden="true" class="ico "><use href="#i-wa"/></svg><span data-en="Chat on WhatsApp">WhatsApp Directo</span></a></div>
+</section>
+
+</main><footer class="site-footer">
+<div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-about"><a class="brand" data-route="/" href="/"><span class="hp" aria-hidden="true">HP</span><span>Haciendo<b>Páginas</b> SpA</span></a>
+      <p data-en="We specialize in corporate web engineering and e-learning platforms (Moodle &amp; SENCE) for companies and institutions in Chile, Spain and Peru.">Firma especializada en Ingeniería de Software Web Corporativo y Ecosistemas E-Learning (Moodle &amp; SENCE) para empresas e instituciones en Chile, España y Perú.</p>
+      <div class="footer-contact"><a href="mailto:contacto@haciendopaginas.com"><svg aria-hidden="true" class="ico "><use href="#i-mail"/></svg>contacto@haciendopaginas.com</a><span>Chillán &amp; Santiago, Chile</span></div>
+    </div>
+    <div class="footer-links"><h2 data-en="Services">Servicios</h2><a data-route="/desarrollo-web/#portales" href="/desarrollo-web/#portales" class=""><span data-en="Corporate Websites">Portales Web Corporativos</span></a><a data-route="/desarrollo-web/#acceso" href="/desarrollo-web/#acceso" class=""><span data-en="Client Portals &amp; OWASP Security">Áreas Privadas &amp; Seguridad OWASP</span></a><a data-route="/desarrollo-web/#pagos" href="/desarrollo-web/#pagos" class=""><span data-en="Transaction Platforms">Plataformas Transaccionales</span></a><a data-route="/soporte-moodle/" href="/soporte-moodle/" class=""><span data-en="Moodle &amp; SENCE Support">Soporte Moodle &amp; SENCE</span></a></div>
+    <div class="footer-links"><h2 data-en="Company">Empresa</h2><a data-route="/nosotros/" href="/nosotros/" class=""><span data-en="Senior Engineers">Ingeniería Senior</span></a><a data-route="/#faq" href="/#faq" class=""><span data-en="Frequently Asked Questions">Preguntas Frecuentes</span></a><a data-route="/contacto/" href="/contacto/" class=""><span data-en="Request a Quote">Cotización Formal</span></a><a data-route="/agenda/" href="/agenda/" class="book-link"><span data-en="Book a Meeting (20 min)">Agendar Reunión (20 min)</span></a></div>
+  </div>
+  <div class="footer-bottom"><small>© 2026 Haciendo Páginas SpA. <span data-en="All rights reserved.">Todos los derechos reservados.</span></small><span>Chile · <span data-en="Spain">España</span> · <span data-en="Peru">Perú</span></span></div>
+</div></footer>
+</body></html>
