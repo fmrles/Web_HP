@@ -1,0 +1,56 @@
+# Apache 2.4. Publicar el contenido de esta carpeta en la raíz del dominio.
+# Requiere mod_rewrite y AllowOverride FileInfo Options (Indexes para mod_expires).
+Options -MultiViews -Indexes
+AddDefaultCharset UTF-8
+AddType text/plain .txt
+AddType application/xml .xml
+AddType image/webp .webp
+AddType image/png .png
+AddType image/svg+xml .svg
+
+RewriteEngine On
+RewriteRule ^(?:desarrollo-web|soporte-moodle|nosotros|contacto|agenda)/(index|desarrollo-web|soporte-moodle|nosotros|contacto|agenda)\.html$ /$1.html [R=301,END]
+RewriteRule ^design-system(?:/|$) - [F,END,NC]
+
+# Migración. La excepción e-learning precede a la regla general de diseño web.
+RewriteRule ^producto/(?:plan-soporte-lite-moodle|plan-soporte-full-moodle|soporte-moodle-prepago|diseno-web-elearning)/?$ /soporte-moodle/ [R=301,END,NC]
+RewriteRule ^(?:producto/diseno-web-[^/]+|catalogo)/?$ /desarrollo-web/ [R=301,END,NC]
+RewriteRule ^(?:marketing-digital|produccion-audiovisual|diseno-grafico)/?$ / [R=301,END,NC]
+
+# Las peticiones externas al HTML usan la URL canónica. END evita reprocesar la ruta interna.
+RewriteCond %{THE_REQUEST} \s/+index\.html(?:[?\s]) [NC]
+RewriteRule ^index\.html$ / [R=301,END]
+RewriteCond %{THE_REQUEST} \s/+[^?\s]+\.html(?:[?\s]) [NC]
+RewriteRule ^(desarrollo-web|soporte-moodle|nosotros|contacto|agenda)\.html$ /$1/ [R=301,END]
+RewriteRule ^(desarrollo-web|soporte-moodle|nosotros|contacto|agenda)$ /$1/ [R=301,END]
+
+# Rutas internas y recursos relativos. Se conservan los parámetros de idioma y plan.
+RewriteRule ^$ index.html [END]
+RewriteRule ^(desarrollo-web|soporte-moodle|nosotros|contacto|agenda)/$ $1.html [END]
+RewriteRule ^(?:desarrollo-web|soporte-moodle|nosotros|contacto|agenda)/(assets/(?:styles\.css|fonts\.css|app\.js|logo-[a-z]+\.webp|logo_b\.png|equipo\.webp|moodle\.svg|sence\.svg))$ $1 [END]
+
+<IfModule mod_filter.c>
+  <IfModule mod_brotli.c>
+    AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/javascript application/javascript application/xml text/xml image/svg+xml
+  </IfModule>
+  <IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/xml text/xml image/svg+xml
+  </IfModule>
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 30 days"
+  ExpiresByType text/javascript "access plus 30 days"
+  ExpiresByType application/javascript "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 30 days"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(?:css|js|woff2|webp|png|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(?:html|txt|xml)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  Header merge Vary Accept-Encoding
+</IfModule>

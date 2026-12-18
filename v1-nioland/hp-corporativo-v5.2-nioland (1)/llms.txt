@@ -1,0 +1,25 @@
+# Haciendo Páginas SpA
+
+> Empresa chilena de desarrollo web corporativo y soporte Moodle para Chile, España y Perú. La integración con SENCE se ofrece en Chile.
+
+## Sitio en español
+
+- [Desarrollo web corporativo y soporte Moodle](https://haciendopaginas.com/): Portales corporativos, integraciones y soporte Moodle para empresas e instituciones de Chile, España y Perú. Integración SENCE en Chile.
+- [Desarrollo web corporativo a medida](https://haciendopaginas.com/desarrollo-web/): Portales, áreas privadas, reservas e integración de pagos con ERP. Tu organización recibe el repositorio y es dueña del código a medida.
+- [Soporte Moodle y SENCE en Chile, España y Perú](https://haciendopaginas.com/soporte-moodle/): Planes SLA, mantenimiento y desarrollo Moodle para empresas y centros de formación. Integración SENCE y asistencia biométrica en Chile.
+- [Nosotros y nuestra metodología](https://haciendopaginas.com/nosotros/): Conoce a Haciendo Páginas SpA, nuestras cinco etapas de trabajo, la entrega del código y la cobertura en Chile, España y Perú.
+- [Contacto y solicitudes de proyecto](https://haciendopaginas.com/contacto/): Consulta sobre desarrollo web, plataformas educativas, hosting o planes de soporte Moodle con Haciendo Páginas SpA.
+- [Agenda una reunión de 20 minutos](https://haciendopaginas.com/agenda/): Propón una videollamada por Google Meet o Zoom con Haciendo Páginas SpA en horario de Santiago, Madrid o Lima.
+
+## English
+
+- [Corporate web development and Moodle support](https://haciendopaginas.com/?lang=en): Corporate websites, integrations and Moodle support in Chile, Spain and Peru, including SENCE integration in Chile.
+- [Custom corporate web development](https://haciendopaginas.com/desarrollo-web/?lang=en): Websites, client portals, bookings and ERP payment integration. Your organization receives the repository and owns the custom code.
+- [Moodle support in Chile, Spain and Peru](https://haciendopaginas.com/soporte-moodle/?lang=en): SLA plans, Moodle maintenance and development for businesses and training providers. SENCE integration and biometric attendance in Chile.
+- [About us and our process](https://haciendopaginas.com/nosotros/?lang=en): Learn about our five project stages, code handover and support in Chile, Spain and Peru.
+- [Contact and project enquiries](https://haciendopaginas.com/contacto/?lang=en): Contact Haciendo Páginas SpA about web development, e-learning platforms, hosting or Moodle support plans.
+- [Request a 20-minute meeting](https://haciendopaginas.com/agenda/?lang=en): Request a Google Meet or Zoom call with Haciendo Páginas SpA in Santiago, Madrid or Lima time.
+
+## Contacto
+
+contacto@haciendopaginas.com

@@ -1,0 +1,199 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contacto y solicitudes de proyecto | Haciendo Páginas SpA</title><meta name="description" content="Consulta sobre desarrollo web, plataformas educativas, hosting o planes de soporte Moodle con Haciendo Páginas SpA."><link rel="canonical" href="https://haciendopaginas.com/contacto/"><link rel="alternate" hreflang="es" href="https://haciendopaginas.com/contacto/"><link rel="alternate" hreflang="en" href="https://haciendopaginas.com/contacto/?lang=en"><link rel="alternate" hreflang="x-default" href="https://haciendopaginas.com/contacto/"><meta property="og:type" content="website"><meta property="og:url" content="https://haciendopaginas.com/contacto/"><meta property="og:title" content="Contacto y solicitudes de proyecto | Haciendo Páginas SpA"><meta property="og:description" content="Consulta sobre desarrollo web, plataformas educativas, hosting o planes de soporte Moodle con Haciendo Páginas SpA."><meta property="og:locale" content="es_CL"><meta property="og:site_name" content="Haciendo Páginas SpA"><meta property="og:image" content="https://haciendopaginas.com/assets/equipo.webp?v=c816b1d897"><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230058c4'/%3E%3Cpath stroke='white' stroke-width='5' d='M9 6v20M23 6v20M9 16h14'/%3E%3C/svg%3E" rel="icon"/><link rel="stylesheet" href="assets/fonts.css?v=a3f7426be9"><link rel="stylesheet" href="assets/styles.css?v=7ba2505cc3"><style>
+  /* ============ Contacto: sobrio, fondo claro, sin tarjetas ============ */
+  .contact-clean {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: clamp(1.35rem, 3.2vw, 2.75rem) 0 clamp(3.5rem, 8vw, 7rem);
+    background: linear-gradient(180deg, #e9f5ff 0%, #f6fbff 38%, #ffffff 78%);
+    color: #0b2447;
+  }
+
+  /* Ondas del index: atraviesan toda la pantalla, de borde a borde */
+  .contact-clean > .waves {
+    display: block;
+    position: absolute;
+    top: 50%;
+    bottom: auto;
+    left: 0;
+    width: 100%;
+    height: min(100%, 900px);
+    min-height: 520px;
+    max-width: none;
+    transform: translateY(-50%);
+    opacity: .32;
+    pointer-events: none;
+    z-index: -1;
+  }
+  .contact-clean .wrap { position: relative; z-index: 1; }
+  .contact-clean [hidden] { display: none !important; }
+  .contact-clean .vh {
+    position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+
+  /* Encabezado */
+  .contact-clean__head { max-width: 40rem; margin: 0 0 clamp(2.25rem, 5vw, 3.5rem); }
+  .contact-clean__head h1 { margin: 0 0 1rem; font-size: clamp(2.2rem, 4vw, 3.4rem); }
+  .contact-clean__head h1 em { color: var(--blue); }
+  .contact-clean__head p { margin: 0; max-width: 52ch; color: #3d5573; }
+
+  /* Distribución: formulario + datos en texto plano */
+  .contact-clean__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(250px, .8fr);
+    gap: 3rem clamp(3rem, 7vw, 6rem);
+    align-items: start;
+  }
+
+  /* Formulario sin caja */
+  .contact-clean #request {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+  }
+  .contact-clean #request > p { margin: 0 0 1.75rem; color: #3d5573; }
+  .contact-clean .fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 2rem;
+  }
+  .contact-clean .fields .wide { grid-column: 1 / -1; }
+  .contact-clean .field { margin: 0; min-width: 0; }
+  .contact-clean #request label {
+    display: block;
+    margin: 0 0 .1rem;
+    font-size: .875rem;
+    font-weight: 600;
+    color: #0b2447;
+  }
+  .contact-clean #request input,
+  .contact-clean #request select,
+  .contact-clean #request textarea {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 3rem;
+    margin: .15rem 0 0;
+    padding: .7rem .25rem;
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #0b2447;
+    background-color: rgba(255, 255, 255, .72);
+    border: 0;
+    border-bottom: 1px solid #8fa8c6;
+    border-radius: 0;
+    box-shadow: none;
+    outline: 0;
+    -webkit-appearance: none;
+    appearance: none;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .contact-clean #request select {
+    padding-right: 2rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%230b2447' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right .3rem center;
+    cursor: pointer;
+  }
+  .contact-clean #request textarea { min-height: 8rem; resize: vertical; }
+  .contact-clean #request input:focus,
+  .contact-clean #request select:focus,
+  .contact-clean #request textarea:focus {
+    border-bottom-color: #0058c4;
+    box-shadow: 0 1px 0 #0058c4;
+  }
+  .contact-clean #request input:focus-visible,
+  .contact-clean #request select:focus-visible,
+  .contact-clean #request textarea:focus-visible {
+    outline: 2px solid #0058c4;
+    outline-offset: 2px;
+  }
+  .contact-clean #request [aria-invalid="true"],
+  .contact-clean #request .invalid input,
+  .contact-clean #request .invalid select,
+  .contact-clean #request .invalid textarea { border-bottom-color: #b42318; }
+  .contact-clean .error { margin: 0; font-size: .82rem; }
+  .contact-clean .error:not(:empty) { margin-top: .35rem; }
+  .contact-clean .selected-service { margin: 0; font-size: .92rem; color: #3d5573; }
+  .contact-clean .intake-submit { margin-top: 2rem; }
+  .contact-clean .intake-submit .btn { flex: 0 0 auto; width: auto; margin-top: 0; border-radius: 7px; }
+  .contact-clean #request small { display: block; text-align: left; margin-top: .9rem; font-size: .85rem; color: #4a6283; }
+  .contact-clean #fallback { margin: 1rem 0 0; font-size: .92rem; }
+  .contact-clean #fallback a { color: #0058c4; text-decoration: underline; text-underline-offset: 3px; }
+  .contact-clean #copy { margin-top: .75rem; }
+
+  /* Datos de contacto: texto plano separado por líneas finas, sin panel */
+  .contact-clean .contact-info {
+    display: block;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    color: #0b2447;
+  }
+  .contact-clean .contact-info__block { padding: 1.5rem 0; }
+  .contact-clean .contact-info__block:first-child { padding-top: 0; }
+  .contact-clean .contact-info__block:last-child { padding-bottom: 0; }
+  .contact-clean .contact-info__block + .contact-info__block { border-top: 1px solid rgba(11, 36, 71, .16); }
+  .contact-clean .contact-info h2 {
+    margin: 0 0 .5rem;
+    font-size: 1rem;
+    line-height: 1.3;
+    font-weight: 700;
+    color: #0b2447;
+  }
+  .contact-clean .contact-info p { margin: 0; }
+  .contact-clean .contact-info__mail {
+    font-weight: 600;
+    color: #0058c4;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+  }
+  .contact-clean .contact-links { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
+  .contact-clean .btn-wa,
+  .contact-clean .btn-cal {
+    all: unset;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #0b2447;
+    text-decoration: underline;
+    text-decoration-color: rgba(0, 88, 196, .35);
+    text-underline-offset: 4px;
+    cursor: pointer;
+  }
+  .contact-clean .btn-wa svg,
+  .contact-clean .btn-cal svg { color: #0058c4; flex: none; }
+  .contact-clean .btn-wa:hover,
+  .contact-clean .btn-cal:hover { color: #0058c4; text-decoration-color: currentColor; }
+  .contact-clean .btn-wa:focus-visible,
+  .contact-clean .btn-cal:focus-visible,
+  .contact-clean .contact-info__mail:focus-visible {
+    outline: 2px solid #0058c4;
+    outline-offset: 3px;
+  }
+  .contact-clean .countries { flex-wrap: wrap; gap: .5rem 1.25rem; color: #0b2447; }
+
+  @media (max-width: 900px) {
+    .contact-clean__layout { grid-template-columns: 1fr; gap: 3rem; }
+    .contact-clean .contact-info { padding-top: 2rem; border-top: 1px solid rgba(11, 36, 71, .16); }
+  }
+  @media (max-width: 560px) {
+    .contact-clean .fields { grid-template-columns: 1fr; gap: 1.5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .contact-clean #request input, .contact-clean #request select, .contact-clean #request textarea { transition: none; }
+  }
+</style><script defer src="assets/app.js?v=5ae3ced557"></script><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://haciendopaginas.com/#organization","name":"Haciendo Páginas SpA","url":"https://haciendopaginas.com/","email":"contacto@haciendopaginas.com","areaServed":["CL","ES","PE"]},{"@type":"ContactPage","url":"https://haciendopaginas.com/contacto/","name":"Contacto y solicitudes de proyecto","description":"Consulta sobre desarrollo web, plataformas educativas, hosting o planes de soporte Moodle con Haciendo Páginas SpA.","inLanguage":"es","publisher":{"@id":"https://haciendopaginas.com/#organization"}}]}</script></head><body id="inicio" data-page="contacto" data-title="Contact and project enquiries" data-description="Contact Haciendo Páginas SpA about web development, e-learning platforms, hosting or Moodle support plans."><svg aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;pointer-events:none"><defs><linearGradient id="thread"><stop stop-color="#0085FF" stop-opacity=".42"/><stop offset=".28" stop-color="#38BDF8"/><stop offset=".75" stop-color="#0085FF"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient><g id="ribbon" fill="none" stroke="url(#thread)" stroke-width="1"><path d="M-12 245C130 175 222 570 405 499S590 365 800 420"/><path d="M-12 254C130 194 222 563 405 497S590 371 800 426"/><path d="M-12 263C130 213 222 556 405 495S590 377 800 432"/><path d="M-12 272C130 232 222 549 405 493S590 383 800 438"/><path d="M-12 281C130 251 222 542 405 491S590 389 800 444"/><path d="M-12 290C130 270 222 535 405 489S590 395 800 450"/><path d="M-12 299C130 289 222 528 405 487S590 401 800 456"/><path d="M-12 308C130 308 222 521 405 485S590 407 800 462"/><path d="M-12 317C130 327 222 514 405 483S590 413 800 468"/><path d="M-12 326C130 346 222 507 405 481S590 419 800 474"/><path d="M-12 335C130 365 222 500 405 479S590 425 800 480"/><path d="M-12 344C130 384 222 493 405 477S590 431 800 486"/><path d="M-12 353C130 403 222 486 405 475S590 437 800 492"/><path d="M-12 362C130 422 222 479 405 473S590 443 800 498"/><path d="M-12 371C130 441 222 472 405 471S590 449 800 504"/><path d="M-12 380C130 460 222 465 405 469S590 455 800 510"/><path d="M-12 389C130 479 222 458 405 467S590 461 800 516"/><path d="M-12 398C130 498 222 451 405 465S590 467 800 522"/><path d="M-12 407C130 517 222 444 405 463S590 473 800 528"/><path d="M-12 416C130 536 222 437 405 461S590 479 800 534"/><path d="M-12 425C130 555 222 430 405 459S590 485 800 540"/><path d="M-12 434C130 574 222 423 405 457S590 491 800 546"/></g><symbol id="waves" viewBox="0 0 1440 600" preserveAspectRatio="none"><use href="#ribbon" /><use href="#ribbon" transform="translate(1440 0) scale(-1 1)" /></symbol></defs></svg><a class="skip" href="#main"><span data-en="Skip to content">Ir al contenido</span></a><header><div class="wrap bar"><a class="brand" href="index.html"><img alt="" aria-hidden="true" class="brand-logo" height="36" src="assets/logo_b.png?v=6f50448463" width="50"/>HaciendoPáginas</a> <button aria-controls="nav" aria-expanded="false" aria-label="Menú" id="menu"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="20"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button><nav id="nav"><a class="home-link" href="index.html"><span data-en="Home">Inicio</span></a><a href="desarrollo-web.html"><span data-en="Web development">Desarrollo web</span></a><a href="soporte-moodle.html">Moodle &amp; SENCE</a><a class="" href="nosotros.html"><span data-en="About us">Nosotros</span></a><a href="index.html#faq"><span data-en="FAQs">Preguntas frecuentes</span></a><a class="" aria-current="page" href="contacto.html"><span data-en="Contact">Contacto</span></a><a class="agenda-link" href="agenda.html"><span data-en="Book a meeting">Agendar reunión</span></a></nav><div class="langs"><a aria-current="true" aria-label="ES · Español" href="?lang=es" lang="es">ES</a><a aria-label="EN · English" href="?lang=en" lang="en">EN</a></div><a class="btn" href="agenda.html"><span data-en="Book a meeting">Agendar reunión</span><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="20"><path d="M5 19 19 5M6 5h13v13"></path></svg></a></div></header><main id="main"><section class="contact-clean"><svg class="waves" aria-hidden="true" focusable="false"><use href="#waves" width="100%" height="100%" /></svg><div class="wrap"><div class="contact-clean__head"><h1><span data-en="Tell us about">Cuéntanos</span> <em><span data-en="your project">tu proyecto</span></em></h1><p><span data-en="Tell us what your organization needs, which systems you use and when the project needs to go live. We will use these details to define the scope and prepare a proposal.">Tu consulta llega al equipo de ingeniería. Incluye los plazos y las integraciones que necesitas.</span></p></div><div class="contact-clean__layout"><form id="request" action="mailto:contacto@haciendopaginas.com" method="post" enctype="text/plain"><h2 class="vh"><span data-en="Corporate">Solicitud</span> <em><span data-en="enquiry">corporativa</span></em></h2><p><span data-en="Complete the fields to prepare your email.">Completa los campos para preparar el correo.</span></p><div class="fields"><div class="field"><label for="name"><span data-en="Full name">Nombre y apellido</span></label><input id="name" name="name" required aria-describedby="error-name" autocomplete="name" maxlength="90"><div class="error" id="error-name" aria-live="polite"></div></div><div class="field"><label for="company"><span data-en="Organization">Empresa o institución</span></label><input id="company" name="company" required aria-describedby="error-company" autocomplete="organization" maxlength="100"><div class="error" id="error-company" aria-live="polite"></div></div><div class="field"><label for="email"><span data-en="Work email">Correo corporativo</span></label><input id="email" name="email" required aria-describedby="error-email" type="email" autocomplete="email" maxlength="150"><div class="error" id="error-email" aria-live="polite"></div></div><div class="field"><label for="zone"><span data-en="Time zone">Zona horaria</span></label><select id="zone" name="zone" required aria-describedby="error-zone"><option value="America/Santiago" data-en="Chile · Santiago">Chile · Santiago</option><option value="Europe/Madrid" data-en="Spain · Madrid">España · Madrid</option><option value="America/Lima" data-en="Peru · Lima">Perú · Lima</option></select><div class="error" id="error-zone" aria-live="polite"></div></div><div class="field wide"><label for="service"><span data-en="Service requested">Servicio requerido</span></label><select id="service" name="service" required aria-describedby="error-service"><option value="" data-en="Select a service">Selecciona un servicio</option><option value="0" data-en="Custom corporate website">Portal Web Corporativo a Medida</option><option value="1" data-en="Private client or user area (secure access)">Área Privada de Clientes o Usuarios (Acceso Seguro)</option><option value="2" data-en="Transaction platform or automated payment workflows">Plataforma Transaccional o Flujos de Pago Automatizados</option><option value="3" data-en="Real-time booking and scheduling system">Sistema de Reserva y Agenda en Tiempo Real</option><option value="4" data-en="Moodle support and consulting (Spain / Peru / Chile)">Soporte y Consultoría Moodle (España / Perú / Chile)</option><option value="5" data-en="Custom Moodle development (dashboards / apps)">Desarrollo a Medida en Moodle (Dashboards / Apps)</option><option value="6" data-en="Dedicated cloud hosting, domain and security">Hosting Cloud Dedicado, Dominio y Seguridad</option><option value="7" data-en="Other business enquiry">Otro requerimiento corporativo</option></select><div class="error" id="error-service" aria-live="polite"></div></div><p class="wide selected-service" id="service-note" hidden></p><div class="wide" id="plan-field" hidden><label for="plan"><span data-en="Support plan">Plan de soporte</span></label><select id="plan" name="plan"><option value="" data-en="Undecided">Por definir</option><option value="0" data-en="Lite">Lite</option><option value="1" data-en="Pro">Pro</option><option value="2" data-en="Enterprise &amp; SENCE">Enterprise &amp; SENCE</option></select></div><div class="field wide"><label for="message"><span data-en="Project context and timeline">Contexto técnico y plazos</span></label><textarea id="message" name="message" required aria-describedby="error-message" rows="4" maxlength="700"></textarea><div class="error" id="error-message" aria-live="polite"></div></div></div><div class="intake-submit"><button class="btn" type="submit"><span data-en="Prepare request">Preparar solicitud</span><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="20"><path d="M5 19 19 5M6 5h13v13"></path></svg></button></div><small><span data-en="Your email app will open for you to review and send the request.">Se abrirá tu aplicación de correo para revisar y enviar la solicitud.</span></small><p id="fallback" hidden role="status"><span data-en="If your email app does not open, you can">Si el correo no se abre, puedes</span> <a id="draft" href="mailto:contacto@haciendopaginas.com"><span data-en="try again">volver a intentarlo</span></a> <span data-en="or copy the text below.">o copiar el texto de abajo.</span></p><textarea hidden readonly id="copy" rows="5" aria-label="Solicitud"></textarea></form><aside class="contact-info"><div class="contact-info__block"><h2><span data-en="Direct email">Correo directo</span></h2><p><a class="contact-info__mail" href="mailto:contacto@haciendopaginas.com">contacto@haciendopaginas.com</a></p></div><div class="contact-info__block"><h2><span data-en="Direct channels">Canales directos</span></h2><div class="contact-links"><a class="btn-wa" href="https://wa.me/56989533812" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="19"><path d="M21.8 11.8A9.7 9.7 0 0 1 7.5 20.4L2 22l1.5-5.3A9.7 9.7 0 1 1 21.8 11.8Z"/><path fill="currentColor" stroke="none" d="M8.1 6.8c.3-.3.6-.4.9-.4h.6c.3 0 .5.1.7.6l1 2.3c.2.5-.5 1.1-1 1.7-.2.2-.1.4 0 .6.8 1.3 1.9 2.2 3.2 2.7.3.1.5.1.7-.1l.9-1.1c.2-.3.5-.3.8-.2l2.1 1c.3.2.4.3.4.6-.1 1-.4 1.8-1.3 2.3-1 .5-2 .5-3.3 0-2.6-.9-4.9-3-6.2-5.4-.8-1.5-.8-3.5.5-4.6Z"/></svg><span data-en="WhatsApp Direct">WhatsApp Directo</span></a><a class="btn-cal" href="agenda.html"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="19"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10.5h18"/></svg><span data-en="Book a meeting (20 min)">Agendar reunión (20 min)</span></a></div></div><div class="contact-info__block"><h2><span data-en="Coverage">Cobertura</span></h2><div class="countries"><span><svg aria-hidden="true" height="14" viewBox="0 0 21 14" width="21"><path d="M0 0h21v14H0z" fill="white"></path><path d="M0 7h21v7H0z" fill="#d92839"></path><path d="M0 0h7v7H0z" fill="#0051ae"></path><path d="m3.5 1 .6 1.8h1.8L4.5 4l.5 1.8-1.5-1.1L2 5.8 2.5 4 1 2.8h1.9Z" fill="white"></path></svg>Chile</span> <span><svg aria-hidden="true" height="14" viewBox="0 0 21 14" width="21"><path d="M0 0h21v14H0z" fill="#ce1e31"></path><path d="M0 3.5h21v7H0z" fill="#ffcb21"></path><path d="M6 5.5V9" stroke="#d82234" stroke-width="2"></path><path d="M4.5 6V9m3-3v3" stroke="#ffefc0" stroke-width=".8"></path></svg><b data-en="Spain">España</b></span> <span><svg aria-hidden="true" height="14" viewBox="0 0 21 14" width="21"><path d="M0 0h21v14H0z" fill="#e02939"></path><path d="M7 0h7v14H7z" fill="white"></path></svg><b data-en="Peru">Perú</b></span></div></div></aside></div></div></section></main><footer class="wrap pad" id="contacto"><div><a class="brand" href="index.html"><img alt="" aria-hidden="true" class="brand-logo" height="30" src="assets/logo_b.png?v=6f50448463" width="42"/>HaciendoPáginas</a><p>Haciendo Páginas SpA<br/><span data-en="Chile, Spain and Peru">Chile, España y Perú</span></p></div><div><h2><span data-en="Services">Servicios</span></h2><a class="" href="desarrollo-web.html"><span data-en="Web development">Desarrollo web</span></a><a class="" href="soporte-moodle.html">Moodle &amp; SENCE</a><a class="" href="nosotros.html"><span data-en="About us">Nosotros</span></a></div><div><h2><span data-en="Contact">Contacto</span></h2><a href="contacto.html"><span data-en="Contact form">Formulario de contacto</span></a><a href="mailto:contacto@haciendopaginas.com">contacto@haciendopaginas.com</a><a class="" href="agenda.html"><span data-en="Book a meeting">Agendar reunión</span></a><a class="" href="index.html#faq"><span data-en="FAQs">Preguntas frecuentes</span></a></div></footer></body></html>
