@@ -1,0 +1,25 @@
+# Haciendo Páginas SpA
+
+> Firma de ingeniería de software especializada en desarrollo web corporativo a medida y soporte Moodle. Operación remota en tu zona horaria. Integración normativa SENCE para organismos de capacitación.
+
+## Sitio en español
+
+- [Desarrollo web corporativo y soporte Moodle](https://haciendopaginas.com/): Portales corporativos a medida, áreas privadas seguras, integraciones de pago y soporte Moodle con integración SENCE.
+- [Desarrollo web corporativo a medida](https://haciendopaginas.com/desarrollo-web/): Portales, áreas privadas OWASP, reservas e integración de pagos con ERP. Tu organización recibe el repositorio y conserva el 100 % de la propiedad del código a medida.
+- [Soporte Moodle y SENCE](https://haciendopaginas.com/soporte-moodle/): Planes SLA (Lite, Pro y Enterprise & SENCE), mantenimiento preventivo, alta concurrencia para evaluaciones masivas e integración SENCE.
+- [Nosotros y nuestra metodología](https://haciendopaginas.com/nosotros/): Metodología de cinco etapas, seguimiento del proyecto, propiedad total del código a medida y atención remota.
+- [Contacto y solicitudes de proyecto](https://haciendopaginas.com/contacto/): Consulta directa con el equipo de ingeniería sobre desarrollo web, plataformas Moodle, hosting dedicado o planes SLA.
+- [Agenda una reunión de 20 minutos](https://haciendopaginas.com/agenda/): Propón una videollamada por Google Meet o Zoom coordinada en tu zona horaria.
+
+## English
+
+- [Corporate web development and Moodle support](https://haciendopaginas.com/?lang=en): Custom corporate portals, secure client areas, payment integrations and Moodle support including SENCE integration.
+- [Custom corporate web development](https://haciendopaginas.com/desarrollo-web/?lang=en): Websites, OWASP client portals, bookings and ERP payment integration with 100% custom code handover.
+- [Moodle & SENCE support](https://haciendopaginas.com/soporte-moodle/?lang=en): SLA plans (Lite, Pro and Enterprise & SENCE), preventive maintenance, peak-load assessments and SENCE integration.
+- [About us and our process](https://haciendopaginas.com/nosotros/?lang=en): Five-stage engineering methodology, project coordination, 100% custom code ownership and remote support.
+- [Contact and project enquiries](https://haciendopaginas.com/contacto/?lang=en): Direct enquiry to our engineering team for web development, Moodle platforms, hosting or SLA plans.
+- [Request a 20-minute meeting](https://haciendopaginas.com/agenda/?lang=en): Request a Google Meet or Zoom call in your local time zone.
+
+## Contacto
+
+contacto@haciendopaginas.com
