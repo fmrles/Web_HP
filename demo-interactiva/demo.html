@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haciendo Páginas SpA · Visor interactivo de propuestas + Asistente guiado</title>
+<link rel="stylesheet" href="../v3-b2bizz/assets/fonts.css?v=125ed8bac0">
+<link rel="stylesheet" href="asistente-hp.css?v=253b926872">
+<style>
+  *{box-sizing:border-box}
+  html,body{
+    margin:0;padding:0;width:100%;height:100%;overflow:hidden;
+    background:#020617;font-family:"Plus Jakarta Sans",system-ui,sans-serif;
+  }
+  .stage{position:fixed;inset:0;width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;background:#020617}
+  .viewport{position:relative;width:100%;height:100%;background:#ffffff;overflow:hidden}
+  .viewport iframe{width:100%;height:100%;border:0;display:block;background:#ffffff}
+  .stage.is-mobile{background:#0f172a;padding:20px 12px}
+  .stage.is-mobile .viewport{width:390px;max-width:100%;height:min(844px,100%);border-radius:26px;border:6px solid #1e293b;box-shadow:0 24px 60px rgba(2,6,23,.55)}
+  .stage.is-mobile .hp-guide{position:absolute;right:12px;bottom:12px}
+  .stage.is-mobile .hp-guide-panel{width:354px;max-width:calc(100% - 24px);max-height:calc(100% - 86px)}
+
+  .tray-handle{
+    position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:10001;
+    display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 12px;
+    border:1px solid rgba(148,163,184,.28);border-top:0;border-radius:0 0 9px 9px;
+    background:rgba(2,6,23,.55);color:rgba(248,250,252,.82);
+    font:600 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;
+    backdrop-filter:blur(8px);opacity:.48;transition:opacity .16s ease,background .16s ease,color .16s ease;
+  }
+  .tray-handle:hover,.tray-handle:focus-visible,.tray-handle[aria-expanded="true"]{opacity:1;background:rgba(2,6,23,.92);color:#ffffff;outline:none}
+  .tray-handle[aria-expanded="true"]{opacity:0;pointer-events:none}
+
+  .tray{
+    position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:10002;
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;width:max-content;max-width:calc(100vw - 24px);
+    padding:8px 12px;border-radius:12px;background:rgba(2,6,23,.94);border:1px solid #334155;
+    box-shadow:0 16px 40px rgba(2,6,23,.45);backdrop-filter:blur(10px);color:#e2e8f0;font-size:12px;
+  }
+  .tray[hidden]{display:none}
+  .tray-group{display:inline-flex;align-items:center;gap:6px}
+  .tray label{font-size:11.5px;font-weight:600;color:#94a3b8}
+  .tray select{height:30px;padding:0 8px;border:1px solid #334155;border-radius:7px;background:#0f172a;color:#f8fafc;font:600 12px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+  .tray select:focus-visible{outline:2px solid #38bdf8;outline-offset:1px}
+  .tray-sep{width:1px;height:20px;background:#334155}
+  .tray-ga{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;color:#cbd5e1}
+  .tray-ga code{padding:2px 7px;border-radius:5px;background:#0f172a;border:1px solid #1e293b;color:#7dd3fc;font:600 11px ui-monospace,Consolas,monospace}
+  .tray-close{height:30px;padding:0 10px;border:1px solid #334155;border-radius:7px;background:#1e293b;color:#ffffff;font:600 11.5px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+  .tray-close:hover{background:#334155}
+  .tray-close:focus-visible{outline:2px solid #38bdf8;outline-offset:1px}
+
+  .stage.is-mobile .viewport iframe{height:calc(100% - 58px - env(safe-area-inset-bottom))}
+  .stage.is-mobile .viewport .hp-guide{position:absolute;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;padding:6px 5% calc(7px + env(safe-area-inset-bottom));border-top:1px solid #dbe4ef;background:white}
+  .stage.is-mobile .hp-quick-contact{display:inline-flex;align-items:center;gap:8px;color:#0f172a;font-weight:700;font-size:14px;text-decoration:none;min-height:44px}
+  .stage.is-mobile .hp-quick-contact svg{color:#147239}
+  .stage.is-mobile .viewport .hp-guide-panel{bottom:calc(100% + 6px);right:12px;max-height:min(460px,calc(100dvh - 155px))}
+  @media(max-width:760px){.viewport iframe{height:calc(100% - 58px - env(safe-area-inset-bottom))}}
+</style>
+</head>
+<body>
+  <button type="button" class="tray-handle" id="trayHandle" aria-expanded="false" aria-controls="presenterTray" title="Cambiar versión o vista">
+    <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    <span id="handleLabel">v3 · B2bizz Corporativa</span>
+  </button>
+
+  <div class="tray" id="presenterTray" hidden role="toolbar" aria-label="Controles de presentación">
+    <div class="tray-group">
+      <label for="siteSelect">Versión</label>
+      <select id="siteSelect">
+        <option value="v3" selected>v3 · B2bizz Corporativa</option>
+        <option value="v4">v4 · Híbrida Enterprise CRO</option>
+        <option value="v5">v5 · Agnova Minimalista</option>
+        <option value="v1">v1 · NioLand (previa)</option>
+        <option value="v2">v2 · SimpleFrut (previa)</option>
+      </select>
+    </div>
+    <div class="tray-group">
+      <label for="viewSelect">Vista</label>
+      <select id="viewSelect">
+        <option value="desktop">Pantalla completa</option>
+        <option value="mobile">Móvil (390 px)</option>
+      </select>
+    </div>
+    <div class="tray-group">
+      <label for="langSelect">Idioma</label>
+      <select id="langSelect">
+        <option value="es">ES</option>
+        <option value="en">EN</option>
+      </select>
+    </div>
+    <span class="tray-sep" aria-hidden="true"></span>
+    <div class="tray-ga">
+      <span>GA4: <strong id="clickCount">0</strong></span>
+      <code id="lastEvent">sin clics</code>
+    </div>
+    <button type="button" class="tray-close" id="trayClose">
+      <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+      Ocultar
+    </button>
+  </div>
+
+  <main class="stage" id="stage">
+    <div class="viewport" id="viewport">
+      <iframe id="previewFrame" title="Propuesta Haciendo Páginas SpA"></iframe>
+    </div>
+  </main>
+
+  <script src="asistente-hp.js?v=2d400beeee"></script>
+  <script>
+    const stage = document.getElementById('stage');
+    const viewport = document.getElementById('viewport');
+    const frame = document.getElementById('previewFrame');
+    const trayHandle = document.getElementById('trayHandle');
+    const handleLabel = document.getElementById('handleLabel');
+    const tray = document.getElementById('presenterTray');
+    const trayClose = document.getElementById('trayClose');
+    const siteSelect = document.getElementById('siteSelect');
+    const viewSelect = document.getElementById('viewSelect');
+    const langSelect = document.getElementById('langSelect');
+    const clickCount = document.getElementById('clickCount');
+    const lastEvent = document.getElementById('lastEvent');
+
+    const LABELS = {
+      v3: 'v3 · B2bizz Corporativa',
+      v4: 'v4 · Híbrida Enterprise CRO',
+      v5: 'v5 · Agnova Minimalista',
+      v1: 'v1 · NioLand (previa)',
+      v2: 'v2 · SimpleFrut (previa)'
+    };
+
+    const FOLDERS = {
+      v3: '../v3-b2bizz/',
+      v4: '../v4-hibrida/',
+      v5: '../v5-agnova/',
+      v1: '../v1-nioland/hp-corporativo-v5.2-nioland (1)/',
+      v2: '../v2-simplefrut/hp-corporativo-v5.1-simplefrut/'
+    };
+
+    let clicks = 0;
+    let currentRoute = 'index.html';
+
+    function setTrayOpen(open) {
+      tray.hidden = !open;
+      trayHandle.setAttribute('aria-expanded', String(open));
+    }
+
+    function loadSite(route = currentRoute) {
+      currentRoute = route;
+      const folder = FOLDERS[siteSelect.value] || FOLDERS.v3;
+      const sep = route.includes('?') ? '&' : '?';
+      frame.src = folder + route + sep + 'lang=' + langSelect.value;
+      handleLabel.textContent = LABELS[siteSelect.value];
+    }
+
+    const guide = window.HPGuide.mount({
+      lang: 'es',
+      langSwitch: true,
+      onLangChange: nextLang => {
+        langSelect.value = nextLang;
+        loadSite(currentRoute);
+      },
+      onEvent: name => {
+        clicks += 1;
+        clickCount.textContent = String(clicks);
+        lastEvent.textContent = name;
+      },
+      onNavigate: href => {
+        loadSite(href);
+        guide.close();
+      }
+    });
+
+    frame.addEventListener('load', () => {
+      try {
+        const docLang = frame.contentDocument && frame.contentDocument.documentElement.lang;
+        const fSearch = frame.contentWindow && frame.contentWindow.location.search;
+        const detected = (fSearch && new URLSearchParams(fSearch).get('lang') === 'en') || docLang === 'en' ? 'en' : 'es';
+        if (langSelect.value !== detected) {
+          langSelect.value = detected;
+          guide.setLang(detected);
+        }
+        const fPath = frame.contentWindow && frame.contentWindow.location.pathname;
+        if (fPath) {
+          const file = fPath.split('/').pop();
+          if (file && file.endsWith('.html')) currentRoute = file;
+        }
+      } catch (_) {}
+    });
+
+    const widgetEl = document.querySelector('.hp-guide');
+    if (widgetEl) viewport.appendChild(widgetEl);
+
+    trayHandle.addEventListener('click', () => setTrayOpen(true));
+    trayClose.addEventListener('click', () => setTrayOpen(false));
+    siteSelect.addEventListener('change', () => { loadSite('index.html'); setTrayOpen(false); });
+    langSelect.addEventListener('change', () => { guide.setLang(langSelect.value); loadSite(currentRoute); });
+    viewSelect.addEventListener('change', () => stage.classList.toggle('is-mobile', viewSelect.value === 'mobile'));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !tray.hidden) setTrayOpen(false); });
+
+    const q = new URLSearchParams(location.search);
+    if (q.get('site') && LABELS[q.get('site')]) siteSelect.value = q.get('site');
+    if (q.get('lang') === 'en') { langSelect.value = 'en'; guide.setLang('en'); }
+    loadSite('index.html');
+    if (q.get('tray') === '1') setTrayOpen(true);
+    if (q.get('node')) guide.go(q.get('node'));
+    if (q.get('open') === '1') guide.open();
+  </script>
+</body>
+</html>
