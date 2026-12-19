@@ -10,3 +10,4 @@ Repositorio con las propuestas de rediseño estático para el sitio web corporat
 - **`v4-hibrida/`**: Propuesta multipágina corporativa oscura con ondas vectoriales propias. Incluye 6 páginas HTML, diagnóstico técnico en portada, 9 tarjetas de clientes por rubro, Contacto y Agenda full-bleed azul noche, selector ES/EN y asistente guiado `? Ayuda`.
 - **`v5-agnova/`**: Propuesta multipágina minimalista editorial basada en Agnova. Incluye 6 páginas HTML, portada tipográfica centrada, 9 tarjetas de clientes por rubro, Contacto y Agenda editorial en blanco puro, selector ES/EN y asistente guiado `? Ayuda`.
 - **`demo-interactiva/`**: Visor local (`demo.html`) para comparar las versiones en pantalla completa o vista móvil.
+- **`asistente-ayuda/`**: Archivos independientes (`asistente-hp.css`, `asistente-hp.js` e instrucciones) del botón `? Ayuda` para integrarlo en cualquier versión.
