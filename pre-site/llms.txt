@@ -1,22 +1,22 @@
 # Haciendo Páginas SpA
 
-> Boutique software engineering firm specializing in high-standard corporate web platforms, mission-critical integrations (SSO, ERP, OWASP) and Moodle LMS ecosystems under guaranteed SLA (including SENCE regulatory compliance). Direct senior engineering engagement in Spanish and English across time zones.
+> Software engineering firm specializing in high-standard corporate web platforms, mission-critical integrations (SSO, ERP, OWASP) and Moodle LMS ecosystems under guaranteed SLA (including SENCE regulatory compliance). Direct senior engineering engagement in Spanish and English across time zones.
 
 ## Español
 
-- [Ingeniería web corporativa y ecosistemas Moodle](https://haciendopaginas.com/): Firma boutique de ingeniería senior. Portales de alto rendimiento, áreas privadas OWASP/SSO, flujos de pago con ERP y operación Moodle bajo SLA.
+- [Ingeniería web corporativa y ecosistemas Moodle](https://haciendopaginas.com/): Ingeniería de software senior. Portales de alto rendimiento, áreas privadas OWASP/SSO, flujos de pago con ERP y operación Moodle bajo SLA.
 - [Desarrollo web corporativo a medida](https://haciendopaginas.com/desarrollo-web/): Portales de carga sub-segundo, áreas privadas autenticadas, reservas en tiempo real e integración transaccional con entrega del 100 % del repositorio Git.
 - [Ecosistemas Moodle, Soporte SLA y SENCE](https://haciendopaginas.com/soporte-moodle/): Planes de continuidad SLA (Lite, Pro y Enterprise & SENCE), alta concurrencia para evaluaciones masivas, dashboards de KPIs e integración biométrica SENCE.
-- [Nosotros y modelo boutique de ingeniería](https://haciendopaginas.com/nosotros/): Ingeniería senior de punta a punta sin intermediarios comerciales, metodología en 5 etapas con entorno staging aislado y propiedad total del código.
+- [Nosotros y metodología de ingeniería](https://haciendopaginas.com/nosotros/): Ingeniería senior de punta a punta sin intermediarios comerciales, metodología en 5 etapas con entorno staging aislado y propiedad total del código.
 - [Contacto directo con ingeniería](https://haciendopaginas.com/contacto/): Envío directo de requerimientos técnicos con opción de acuerdo de confidencialidad (NDA) bilateral.
 - [Agendar sesión técnica de 20 minutos](https://haciendopaginas.com/agenda/): Sesión diagnóstica por Google Meet, Zoom o Microsoft Teams coordinada en tu huso horario.
 
 ## English
 
-- [Enterprise Web Engineering & Moodle Ecosystems](https://haciendopaginas.com/?lang=en): Senior-only software engineering boutique for corporate portals, OWASP/SSO private areas, ERP payment workflows and SLA-backed Moodle platforms.
+- [Enterprise Web Engineering & Moodle Ecosystems](https://haciendopaginas.com/?lang=en): Senior software engineering firm for corporate portals, OWASP/SSO private areas, ERP payment workflows and SLA-backed Moodle platforms.
 - [Custom Enterprise Web Engineering](https://haciendopaginas.com/desarrollo-web/?lang=en): High-performance portals, authenticated client environments, booking engines and ERP integrations with 100% Git repository ownership.
 - [Moodle Ecosystems, SLA Support & SENCE](https://haciendopaginas.com/soporte-moodle/?lang=en): Continuous SLA tiers (Lite, Pro, Enterprise & SENCE), peak-concurrency exam scaling, KPI dashboards and biometric compliance.
-- [Boutique Senior Engineering & Process](https://haciendopaginas.com/nosotros/?lang=en): End-to-end senior accountability, isolated staging QA and zero vendor lock-in.
+- [Senior Software Engineering & Process](https://haciendopaginas.com/nosotros/?lang=en): End-to-end senior accountability, isolated staging QA and zero vendor lock-in.
 - [Direct Engineering Contact](https://haciendopaginas.com/contacto/?lang=en): Direct technical intake with bilateral NDA availability.
 - [Book a 20-Minute Technical Session](https://haciendopaginas.com/agenda/?lang=en): Schedule a Google Meet, Zoom or Teams architecture call in your time zone.
 

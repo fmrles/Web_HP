@@ -4,7 +4,7 @@ Repositorio con las propuestas de rediseño estático para el sitio web corporat
 
 ## Versiones
 
-- **`pre-site/`**: **Edición Boutique Enterprise (pre-producción)** basada en `v3`, diseñada para cuentas corporativas de alto valor. Bilingüe `ES`/`EN` sin restricción geográfica de países, posicionamiento senior-only, acceso directo a WhatsApp en portada, diagrama arquitectónico de gobernanza (`Git IP` / `Staging OWASP` / `SLA`), tarjeta OpenGraph corporativa (`og-card.webp`) y despacho multicanal sin fricción en Contacto y Agenda.
+- **`pre-site/`**: **Edición Corporativa Enterprise (pre-producción)** basada en `v3`, diseñada para cuentas corporativas de alto valor. Bilingüe `ES`/`EN` sin restricción geográfica de países, posicionamiento de ingeniería senior, acceso directo a WhatsApp en portada, diagrama arquitectónico de gobernanza (`Git IP` / `Staging OWASP` / `SLA`), tarjeta OpenGraph corporativa (`og-card.webp`) y despacho multicanal sin fricción en Contacto y Agenda.
 - **`v1-nioland/`**: Propuesta multipágina basada en la plantilla NioLand, con portada oscura, formulario de contacto y secciones de servicios.
 - **`v2-simplefrut/`**: Propuesta multipágina inspirada en Simplefrut, con portada en tarjeta oscura y grillas de clientes.
 - **`v3-b2bizz/`**: Propuesta multipágina de consultora B2B luminosa basada en B2bizz. Incluye 6 páginas HTML, explorador interactivo de servicios, 9 tarjetas de clientes por rubro, Contacto y Agenda sin caja, selector ES/EN y asistente guiado `? Ayuda`.

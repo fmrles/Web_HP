@@ -479,9 +479,9 @@ form#request{border:0;border-radius:0;box-shadow:none;background:none;padding:0;
 @media(min-width:1250px){.cap p{min-height:4.95em}}
 
 /* ==========================================================================
-   pre-site Boutique Enterprise Enhancements
+   pre-site Enterprise UI Enhancements
    ========================================================================== */
-.boutique-kicker{
+.hero-kicker{
   display:inline-flex;align-items:center;gap:8px;
   padding:5px 12px;border-radius:999px;
   background:#ffffff;border:1px solid #cfe3fc;
@@ -489,11 +489,11 @@ form#request{border:0;border-radius:0;box-shadow:none;background:none;padding:0;
   letter-spacing:.06em;text-transform:uppercase;
   margin-bottom:18px;box-shadow:0 2px 8px rgba(0,85,186,.06);
 }
-.boutique-kicker::before{
+.hero-kicker::before{
   content:"";width:7px;height:7px;border-radius:999px;
   background:#0085ff;box-shadow:0 0 0 3px rgba(0,133,255,.16);
 }
-.inner .boutique-kicker{margin-bottom:14px}
+.inner .hero-kicker{margin-bottom:14px}
 
 .actions{flex-wrap:wrap;gap:12px 16px!important}
 .btn-wa-hero{
