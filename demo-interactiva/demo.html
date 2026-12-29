@@ -60,14 +60,15 @@
 <body>
   <button type="button" class="tray-handle" id="trayHandle" aria-expanded="false" aria-controls="presenterTray" title="Cambiar versión o vista">
     <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-    <span id="handleLabel">v3 · B2bizz Corporativa</span>
+    <span id="handleLabel">pre-site · Boutique Enterprise</span>
   </button>
 
   <div class="tray" id="presenterTray" hidden role="toolbar" aria-label="Controles de presentación">
     <div class="tray-group">
       <label for="siteSelect">Versión</label>
       <select id="siteSelect">
-        <option value="v3" selected>v3 · B2bizz Corporativa</option>
+        <option value="presite" selected>pre-site · Boutique Enterprise</option>
+        <option value="v3">v3 · B2bizz Corporativa</option>
         <option value="v4">v4 · Híbrida Enterprise CRO</option>
         <option value="v5">v5 · Agnova Minimalista</option>
         <option value="v1">v1 · NioLand (previa)</option>
@@ -121,6 +122,7 @@
     const lastEvent = document.getElementById('lastEvent');
 
     const LABELS = {
+      presite: 'pre-site · Boutique Enterprise',
       v3: 'v3 · B2bizz Corporativa',
       v4: 'v4 · Híbrida Enterprise CRO',
       v5: 'v5 · Agnova Minimalista',
@@ -129,6 +131,7 @@
     };
 
     const FOLDERS = {
+      presite: '../pre-site/',
       v3: '../v3-b2bizz/',
       v4: '../v4-hibrida/',
       v5: '../v5-agnova/',
@@ -146,7 +149,7 @@
 
     function loadSite(route = currentRoute) {
       currentRoute = route;
-      const folder = FOLDERS[siteSelect.value] || FOLDERS.v3;
+      const folder = FOLDERS[siteSelect.value] || FOLDERS.presite;
       const sep = route.includes('?') ? '&' : '?';
       frame.src = folder + route + sep + 'lang=' + langSelect.value;
       handleLabel.textContent = LABELS[siteSelect.value];
