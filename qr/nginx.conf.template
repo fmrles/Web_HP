@@ -1,0 +1,16 @@
+server {
+    listen ${PORT};
+    server_name _;
+    root /srv/hp-qr;
+    index index.html;
+    absolute_redirect off;
+
+    gzip on;
+    gzip_vary on;
+    gzip_min_length 512;
+    gzip_types text/css text/javascript application/javascript image/svg+xml;
+
+    location = /qr { return 308 /qr/; }
+    location /qr/ { rewrite ^/qr/(.*)$ /$1 last; }
+    location / { try_files $uri $uri/ =404; }
+}

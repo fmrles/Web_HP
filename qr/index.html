@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Generador de códigos QR gratis | Haciendo Páginas SpA</title>
+  <meta name="description" content="Crea un QR para tu negocio con enlace, WhatsApp, reseñas, Wi-Fi o contacto. Personalízalo con tu logo y descarga un PNG o SVG para imprimir.">
+  <meta name="theme-color" content="#0058c4">
+  <link rel="canonical" href="https://haciendopaginas.com/qr/">
+  <link rel="icon" href="assets/qr.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/qr-encoder.js"></script>
+  <script defer src="assets/artwork.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#generador">Saltar al generador</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 17a9.5 9.5 0 1 1 3.3 3.2L2 22z"/><path fill="currentColor" stroke="none" d="M8 6.7c.6-.4 1.3-.4 1.6.2l1.1 2.5c.1.4-.5 1.1-1 1.6.7 1.5 1.9 2.7 3.7 3.5.6-.6 1.1-1.7 1.7-1.4l2.6 1.3c.4.3.1 1.5-.4 2.1-1 1.1-2.4 1.2-4.6.2C9.3 15.3 6.6 11.9 6.6 9.3c0-1.1.6-2 1.4-2.6Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.06 6.35 7 .99-5.07 4.95 1.21 7-6.2-3.32-6.2 3.32 1.21-7L1.94 9.34l7-.99z"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8.2a15.7 15.7 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.6a4.6 4.6 0 0 1 6 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-contact" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.7"/><circle cx="8.2" cy="10" r="2"/><path d="M4.9 16c.4-3.1 6.1-3.1 6.6 0M15 10h4m-4 4h3"/></symbol>
+    <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16c0 1 .9 2 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 14 4-4m-1-4 2-2a4.25 4.25 0 0 1 6 6l-4 4a4.24 4.24 0 0 1-6 .1M11 18l-2 2a4.25 4.25 0 0 1-6-6l4-4a4.24 4.24 0 0 1 6-.1"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6h-3M17 12h1"/><path d="M6 14h12v7H6z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-good" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10 4a2.3 2.3 0 0 1 4 0l8 14a2 2 0 0 1-2 3H4a2 2 0 0 1-2-3zM12 9v4m0 4v.1"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.3 7M3 5v6h6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1.5 12s4-7 10.5-7 10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2c2.7 2 5.6 3.2 8 3.6V12c0 5.3-4.2 8.6-8 10-3.8-1.4-8-4.7-8-10V5.6C6.4 5.2 9.3 4 12 2Z"/><path d="m8.6 11.7 2.45 2.45 4.7-4.7"/></symbol>
+    <symbol id="i-vector" viewBox="0 0 24 24"><path d="M6 5h12M5 6v12m14-12v12M6 19h12"/><path d="M3 3h4v4H3zm14 0h4v4h-4zM3 17h4v4H3zm14 0h4v4h-4z"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 1h9v9H1zm2 2v5h5V3zm1 1h3v3H4zm10-3h9v9h-9zm2 2v5h5V3zm1 1h3v3h-3zM1 14h9v9H1zm2 2v5h5v-5zm1 1h3v3H4zm8-5h5v2h-3v3h-2zm7 0h4v5h-2v-3h-2zm-3 4h3v3h-3zm-4 3h2v4h-2zm5 2h4v-2h2v4h-6z"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="https://haciendopaginas.com/"><img class="brand-logo" src="assets/logo_b.png" alt="" aria-hidden="true" width="49" height="35">HaciendoPáginas</a>
+      <nav aria-label="Navegación principal">
+        <a href="#generador" aria-current="location">Generador</a>
+        <a href="#funciona">Cómo funciona</a>
+        <a href="#planes">Planes</a>
+      </nav>
+      <a href="mailto:contacto@haciendopaginas.com?subject=Consulta%20QR" class="contact">Contacto <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="mobileNav" aria-label="Menú"><span></span></button>
+      <div id="mobileNav" hidden>
+        <a href="#generador">Generador</a><a href="#funciona">Cómo funciona</a><a href="#planes">Planes</a><a href="mailto:contacto@haciendopaginas.com">Contacto</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="generador" class="wrap" aria-labelledby="heading">
+      <div class="intro">
+        <div><h1 id="heading">Generador de códigos QR</h1>
+          <p>Personaliza tu código y descárgalo gratis, sin registro.</p>
+        </div>
+        <a class="mobile-preview" href="#vista">Ver QR <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+      </div>
+      <noscript>Activa JavaScript para crear los códigos en tu navegador.</noscript>
+      <div class="studio">
+        <form class="editor surface" autocomplete="off" aria-label="Configuración del QR" novalidate>
+          <section aria-labelledby="typeTitle">
+            <h2 id="typeTitle">Tipo de contenido</h2>
+            <div role="tablist" aria-labelledby="typeTitle">
+              <button type="button" id="tab-url" role="tab" data-kind="url" aria-controls="panel-url" aria-selected="true" tabindex="0"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span>Sitio web</span></button>
+              <button type="button" id="tab-wa" role="tab" data-kind="wa" aria-controls="panel-wa" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span></button>
+              <button type="button" id="tab-google" role="tab" data-kind="google" aria-controls="panel-google" aria-selected="false" tabindex="-1" aria-label="Reseñas Google"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span>Reseñas</span></button>
+              <button type="button" id="tab-wifi" role="tab" data-kind="wifi" aria-controls="panel-wifi" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg><span>Wi-Fi</span></button>
+              <button type="button" id="tab-vcard" role="tab" data-kind="vcard" aria-controls="panel-vcard" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-contact"/></svg><span>Contacto</span></button>
+              <button type="button" id="tab-pdf" role="tab" data-kind="pdf" aria-controls="panel-pdf" aria-selected="false" tabindex="-1" aria-label="Carta / PDF, dinámico Pro"><svg class="icon" aria-hidden="true"><use href="#i-pdf"/></svg><span>Carta / PDF</span></button>
+            </div>
+            <div id="panel-url" class="panel" role="tabpanel" aria-labelledby="tab-url">
+            <label for="url">Dirección web</label>
+            <div class="affix"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg><input type="text" inputmode="url" id="url" value="haciendopaginas.com" placeholder="ejemplo.cl" autocapitalize="none" spellcheck="false" required><button class="clear" type="button" id="clear" aria-label="Borrar dirección"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+            </div>
+            <div id="panel-wa" class="panel" role="tabpanel" aria-labelledby="tab-wa" hidden>
+            <div class="row phone">
+              <label>País<input id="dial" value="+56" inputmode="tel" maxlength="4" aria-label="Código de país" required></label>
+              <label>Número de WhatsApp<input id="phone" type="tel" placeholder="9 1234 5678" maxlength="24" required></label>
+            </div>
+            <label>Mensaje inicial <span class="muted">(opcional)</span><textarea id="message" rows="2" maxlength="500" placeholder="Hola, quisiera hacer una reserva."></textarea></label>
+            </div>
+            <div id="panel-google" class="panel" role="tabpanel" aria-labelledby="tab-google" hidden>
+            <label>Enlace de reseñas de Google<input id="review" type="url" placeholder="https://g.page/r/…/review" required></label>
+            <p class="hint">Pega el enlace de «Pedir reseñas» de tu Perfil de Empresa o el de tu local en Google Maps.</p>
+            </div>
+            <div id="panel-wifi" class="panel" role="tabpanel" aria-labelledby="tab-wifi" hidden>
+            <div class="row">
+              <label>Nombre de la red (SSID)<input id="ssid" placeholder="Wi-Fi del local" required maxlength="32" spellcheck="false" autocomplete="off"></label>
+              <label>Seguridad<select id="security"><option value="WPA">WPA / WPA2</option><option>WEP</option><option value="nopass">Abierta</option></select></label>
+            </div>
+            <div id="passwordRow"><label for="password">Contraseña</label><div class="affix"><input id="password" type="password" autocomplete="new-password" maxlength="128"><button class="clear" id="reveal" type="button" aria-label="Mostrar contraseña" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></button></div></div>
+            <p class="hint">Quien tenga el QR podrá leer los datos de la red. Usa una red de invitados.</p>
+            </div>
+            <div id="panel-vcard" class="panel" role="tabpanel" aria-labelledby="tab-vcard" hidden>
+            <div class="row">
+              <label>Nombre completo<input id="name" required maxlength="92" autocomplete="name"></label>
+              <label>Empresa<input id="company" maxlength="90" autocomplete="organization"></label>
+              <label>Cargo<input id="role" maxlength="80" autocomplete="organization-title"></label>
+              <label>Teléfono<input id="tel" type="tel" maxlength="24" autocomplete="tel"></label>
+              <label>Correo electrónico<input id="email" type="email" maxlength="180" autocomplete="email"></label>
+              <label>Sitio web<input id="website" type="url" placeholder="ejemplo.cl" maxlength="300"></label>
+            </div>
+            <p class="hint">Solo el nombre es obligatorio. Se guardará como contacto vCard 3.0.</p>
+            </div>
+            <div id="panel-pdf" class="panel" role="tabpanel" aria-labelledby="tab-pdf" hidden>
+            <div class="notice"><strong>Dinámico · Pro</strong><p>Con Pro puedes cambiar el PDF sin reimprimir los códigos de las mesas y consultar estadísticas de escaneo.</p></div>
+            <div class="file-area">
+              <input class="visually-hidden file" id="pdf" type="file" accept=".pdf,application/pdf">
+              <label for="pdf" class="upload"><svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg>Elegir PDF <span>(máx. 10 MB)</span></label>
+              <div class="picked" id="pdfPicked" hidden><span></span><button type="button" id="removePdf" aria-label="Quitar PDF"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+            </div>
+            <label>URL de demostración<input id="pdfUrl" type="url" value="https://haciendopaginas.com/" required></label>
+            <p class="hint">Simulación local. El archivo se queda en tu dispositivo. El QR abre la URL indicada. Para mostrar tu PDF, pega un enlace donde ya esté publicado.</p>
+            </div>
+            <p id="error" class="error" role="alert" hidden></p>
+          </section>
+          <section class="custom" aria-labelledby="customTitle">
+            <div class="section-title"><h2 id="customTitle">Personalización</h2><button type="button" id="reset" class="link"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg>Restablecer</button></div>
+            <div class="controls">
+              <div><label for="fgHex">Color del QR</label>
+                <div class="color-control"><input type="color" id="fg" value="#020617" aria-label="Elegir color del qr"><input id="fgHex" value="#020617" maxlength="7" autocomplete="off" spellcheck="false" aria-label="Color del QR hexadecimal"></div>
+              </div>
+              <div><label for="bgHex">Fondo</label>
+                <div class="color-control"><input type="color" id="bg" value="#ffffff" aria-label="Elegir fondo"><input id="bgHex" value="#FFFFFF" maxlength="7" autocomplete="off" spellcheck="false" aria-label="Fondo hexadecimal"></div>
+              </div>
+              <div class="file-area">
+                <span class="label">Logotipo <span class="muted">(opcional)</span></span>
+                <input class="visually-hidden file" type="file" id="logo" accept="image/png,image/jpeg,image/svg+xml,.png,.jpg,.jpeg,.svg">
+                <label for="logo" class="upload"><svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg>Subir logo</label>
+                <div id="logoPicked" class="picked" hidden><span></span><button type="button" id="removeLogo" aria-label="Quitar logo"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+              </div>
+            </div>
+            <div class="contrast" id="contrast" role="status"><svg class="icon" aria-hidden="true"><use href="#i-good"/></svg><span></span></div>
+            <p id="logoMessage" class="hint" role="status" hidden></p>
+            <div class="formats" role="radiogroup" aria-labelledby="formatTitle">
+              <h3 id="formatTitle">Formato de impresión</h3>
+              <label class="choice"><input type="radio" name="format" value="plain" checked><span class="mini plain"><svg class="icon" aria-hidden="true"><use href="#i-qr"/></svg></span>QR solo</label>
+              <label class="choice"><input type="radio" name="format" value="table"><span class="mini table"><svg class="icon" aria-hidden="true"><use href="#i-qr"/></svg></span>Cartel de mesa</label>
+              <label class="choice"><input type="radio" name="format" value="stars"><span class="mini stars"><svg class="icon" aria-hidden="true"><use href="#i-qr"/></svg></span>Reseñas Google</label>
+            </div>
+            <label id="captionRow" hidden>Texto del cartel<input id="caption" maxlength="64" value="Escanea nuestra carta"></label>
+          </section>
+        </form>
+        <section id="vista" class="surface result" aria-labelledby="previewTitle">
+          <div class="section-title"><h2 id="previewTitle">Vista previa</h2>
+            <button class="enlarge" type="button" id="enlarge" aria-label="Ampliar vista previa" title="Ampliar vista previa"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
+          </div>
+          <div class="canvas">
+            <div id="paper" class="paper"></div>
+            <div id="empty" hidden><svg class="icon" aria-hidden="true"><use href="#i-qr"/></svg><p></p></div>
+          </div>
+          <div class="downloads">
+            <button id="png" class="primary" type="button"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Descargar PNG<span>1200 px</span></button>
+            <button id="svg" type="button"><svg class="icon" aria-hidden="true"><use href="#i-vector"/></svg>Descargar SVG</button>
+            <button id="print" type="button"><svg class="icon" aria-hidden="true"><use href="#i-print"/></svg>Imprimir cartel</button>
+          </div>
+          <p id="downloadMessage" role="status" hidden></p>
+          <p class="privacy"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Tus datos se procesan en este dispositivo.</p>
+        </section>
+      </div>
+    </section>
+    <section class="info" id="funciona">
+      <div class="wrap explanation">
+        <h2>¿Por qué nuestros QR estáticos nunca vencen?</h2>
+        <div><p><strong>Un QR estático guarda los datos directamente.</strong> Al escanearlo, el celular lee tu enlace, red o contacto sin pasar por nuestros servidores. Es gratis de por vida. Si apunta a una web, esa página debe seguir disponible.</p>
+        <p><strong>Un QR dinámico guarda un enlace que puedes editar.</strong> Con Pro podrías actualizar tu carta PDF sin cambiar los carteles de las mesas y consultar cuántas veces se escanean.</p></div>
+      </div>
+    </section>
+    <section class="plans wrap" id="planes" aria-labelledby="plansTitle">
+      <h2 id="plansTitle">Opciones para tu negocio</h2>
+      <p>Propuesta referencial. La opción gratis ya funciona. Pro y Empresas se ofrecen bajo consulta.</p>
+      <div class="comparison">
+        <article><h3>Gratis</h3><p>Estático para siempre</p>
+          <ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Sitio web, WhatsApp, Wi-Fi, contacto y reseñas de Google</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Descargas en PNG y SVG</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Sin vencimiento ni registro</li></ul>
+          <a href="#generador">Crear mi QR <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></a>
+        </article>
+        <article><h3>Pro</h3><p>PDF y QR dinámicos</p>
+          <ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Carta o catálogo PDF alojado y editable</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Cambio de enlace sin reimprimir</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Estadísticas de escaneo y sin publicidad</li></ul>
+          <a href="mailto:contacto@haciendopaginas.com?subject=Consulta%20QR%20Pro">Consultar por Pro <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></a>
+        </article>
+        <article><h3>Empresas</h3><p>Pack QR + NFC</p>
+          <ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Gestión para varias sucursales</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Dominio propio</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Soportes físicos con QR y chip NFC para mesas o recepción</li></ul>
+          <a href="mailto:contacto@haciendopaginas.com?subject=Pack%20QR%20%2B%20NFC">Cotizar un pack <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="https://haciendopaginas.com/">Haciendo Páginas SpA <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="mailto:contacto@haciendopaginas.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>contacto@haciendopaginas.com</a></div></footer>
+  <dialog id="zoom" aria-labelledby="zoomTitle">
+    <div class="section-title"><h2 id="zoomTitle">Vista ampliada</h2><button id="close" aria-label="Cerrar" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <div id="large"></div>
+  </dialog>
+  <div id="printOnly" aria-hidden="true"></div>
+</body>
+</html>
